@@ -1,0 +1,64 @@
+{
+  "account": {
+    "name": "阿珂的智能充电宝",
+    "author": "阿珂",
+    "tagline": "每日追踪主流大模型综合智商、代码能力、Agent 实力与官方服务状态"
+  },
+  "report": {
+    "title_template": "大模型智能日报（{date}）| {headline}",
+    "top_n_overall": 10,
+    "top_n_subboard": 5,
+    "enable_charts": true,
+    "include_swebench": true,
+    "include_provider_status": true
+  },
+  "watched_models": [
+    {
+      "label": "OpenAI 旗舰",
+      "organization": "openai",
+      "keywords": ["GPT-6", "GPT-5", "o3", "o4"]
+    },
+    {
+      "label": "Google Gemini 旗舰",
+      "organization": "google",
+      "keywords": ["Gemini 4", "Gemini 3", "Gemini"]
+    },
+    {
+      "label": "Anthropic Claude 旗舰",
+      "organization": "anthropic",
+      "keywords": ["Claude Fable", "Claude Opus", "Claude Sonnet", "Claude"]
+    },
+    {
+      "label": "DeepSeek 系列",
+      "organization": "deepseek",
+      "keywords": ["DeepSeek"]
+    },
+    {
+      "label": "阿里 Qwen 系列",
+      "organization": "alibaba",
+      "keywords": ["Qwen"]
+    },
+    {
+      "label": "月之暗面 Kimi 系列",
+      "organization": "moonshot",
+      "keywords": ["Kimi"]
+    },
+    {
+      "label": "智谱 GLM 系列",
+      "organization": "zhipu",
+      "keywords": ["GLM"]
+    },
+    {
+      "label": "xAI Grok 系列",
+      "organization": "xai",
+      "keywords": ["Grok"]
+    }
+  ],
+  "pinned_exact_models": [],
+  "wechat": {
+    "need_open_comment": 1,
+    "only_fans_can_comment": 0,
+    "auto_publish": false,
+    "use_stable_token": true
+  }
+}
